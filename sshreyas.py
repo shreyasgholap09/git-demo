@@ -46,6 +46,37 @@
 #         print("*", end = "")
 #     print()
 
+# left allign hollow rectangle
+
+# for i in range (1,6):
+#     for j in range (1,6):
+#         if (j==1 or i==j or i==5):
+#             print("*",end=(" "))
+#         else:
+#             print(" ",end=(" "))
+
+#     print()
+
+# solid right align triangle
+
+# for i in range (6,0,-1):
+#     print(" "*i + "*"*(6-i))
+
+# or
+
+# for i in range(6):
+
+#     for j in range (6):
+#         if(j<=6-i):
+#             print(" ",end="")
+#         else:
+#             print("*",end="")
+
+
+
+        
+
+#     print()
 
 
 
